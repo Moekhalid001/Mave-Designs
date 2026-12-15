@@ -4,3 +4,8 @@ node_modules/
 wp-config.php
 wp-content/uploads/
 wp-content/cache/
+app/public/wp-config.php
+app/public/wp-content/uploads/
+app/public/wp-content/cache/
+conf/
+logs/
