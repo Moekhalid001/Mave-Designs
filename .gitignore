@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
